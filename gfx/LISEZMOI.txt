@@ -1,0 +1,2 @@
+Ajoute ici perso.png (et perso_ivre.png en option), 200x200, fond transparent.
+Attention : le depot est public.
