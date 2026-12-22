@@ -1,0 +1,15 @@
+DERNIER VERRE - duel de shots contre Velvet (3DS, homebrew)
+
+Regles : 3 verres par tour (eau, shot +1, poison +4). Tu choisis, Velvet
+prend un des deux restants. Le premier a 10 perd. 3 manches, elle triche
+de plus en plus. Cartes (1 fois par manche) : X revele un verre,
+Y retire 3 points, R echange vos verres.
+
+Compiler avec GitHub : envoie tout le dossier dans un depot (y compris
+.github/workflows/build.yml), onglet Actions, puis telecharge
+"dernier-verre-3dsx".
+
+Compiler sur PC : installe devkitPro (groupe 3ds-dev), puis "make".
+
+Jouer : copie dernier-verre.3dsx dans SD:/3ds/ et lance-le depuis le
+Homebrew Launcher.
